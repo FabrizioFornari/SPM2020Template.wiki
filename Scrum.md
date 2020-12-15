@@ -6,3 +6,10 @@ Scrum is:
 * Lightweight
 * Simple to understand
 * Difficult to master
+
+Benefits:
+* Better Quality Products
+* Reduced time to market
+* Increase Return on Investment
+* Higher Team Morale
+* Enhance Team Collaboration
